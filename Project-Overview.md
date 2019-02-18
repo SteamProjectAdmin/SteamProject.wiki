@@ -7,8 +7,8 @@ The project works are based on a project documentation defined on this Wiki. Thi
 
 1. "Getting started" document where the background of the project is exposed
 2. "Requirements" document, where the project functional requirements are defined
-3. "Interfaces" document, where the different project entity interfaces are designed
-4. "Protocols" document, where the implementation of the interfaces as data exchange protocols are specified
+3. "Interfaces" documents, where the different project entity interfaces are designed
+4. "Protocols" documents, where the implementation of the interfaces as data exchange protocols are specified
 
 In parallel, two more documents contains the [Frequently Asked Questions](https://github.com/SteamProjectAdmin/SteamProject/wiki/FAQs) and the project [Glossary](https://github.com/SteamProjectAdmin/SteamProject/wiki/Glossary).
 
