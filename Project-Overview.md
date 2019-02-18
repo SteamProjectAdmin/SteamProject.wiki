@@ -1,13 +1,16 @@
-The STEAM project is addressed to design and specify a set of interfaces and protocols for automating scale-model systems. On the basis of that specification some hardware and software will be developed with the purpose of validating its suitability.
+The STEAM project is addressed to design and specify a set of interfaces and protocols for automating scale-model systems. On the basis of that specification a proof-of-concept hardware and software will be developed with the purpose of validating its suitability. 
 
-In brief, a scale model system is a set of input/output devices (sensors and actuators) that can be combined in complex machines to perform some tasks on a phisical environment called layout. These machines, or set of devices, are controlled by smart devices that form, together with the machine, a layout item or Litem. Litems are connected to a highest level Manager, that brings the end-user full control on the scale model system.
+However, and just to define a clear project scope, the aim is just defining interfaces and protocols and testing them with one single proof-of-concept. In case that the result was positive, further developments (additional hardware and software) will be adscribed to future projects.
 
-![STEAM - Litem global vision](https://github.com/SteamProjectAdmin/SteamProject/blob/master/doc/wiki/charts/STEAM%20-%20Litem%20global%20vision.png?raw=true)
+# Documentation # 
+The project works are based on a project documentation defined on this Wiki. This documentation, and its suggested reading order, is defined as follows:
 
-As can be seen, a dotted line puts together the Litem and the Manager: STEAM proposes a hardware-agnostic approach, that means that different Litem technologies (both hardware and connectivity) can work together on the same layout and can be controlled by a single Manager. To do that an intermediary, called Concentrator, is necessary between the manager and the smart devices, so the Concentrator could abstract the manager of the smart device technological detail and, therefore, giving the manager an unified vision of all the Litems, whatever technology were they based on. This is described on the next scheme:
+1. "Getting started" document where the background of the project is exposed
+2. "Requirements" document, where the project functional requirements are defined
+3. "Interfaces" document, where the different project entity interfaces are designed
+4. "Protocols" document, where the implementation of the interfaces as data exchange protocols are specified
 
-![STEAM high level architecture](https://github.com/SteamProjectAdmin/SteamProject/blob/master/doc/wiki/charts/STEAM%20-%20High%20level%20architecture.png?raw=trueture.png)
+In parallel, two more documents contains the [Frequently Asked Questions](https://github.com/SteamProjectAdmin/SteamProject/wiki/FAQs) and the project [Glossary](https://github.com/SteamProjectAdmin/SteamProject/wiki/Glossary).
 
-A scale model system is as a set of devices (from now on, artifacts) able to sample information (as a themal sensor or PIR detector), perform an action (as a motor) or act as a data gateway (ie, moving data from one system to another). These devices are combined to form complex machines (from now on, assemblies), though some times a single artifact can be considered as an assembly by themselves.
-
-Putting the previously defined in a practical context, a diy robot with two motors and a pir sensor would be a scale-model assembly of two "motor" artifacts and one "pir sensor" artifact; a scale-model train locomotive would be an assembly of one "motor" artifact and two "relay" artifacts (front and rear lights). If that train had a tachometer in order to know the train speed, the assembly would have an extra "tachometer" artifact.
+# Resources # 
+The project is supported by two sites: The GitHub [SteamProjectAdmin/SteamProject/](https://github.com/SteamProjectAdmin/SteamProject/) repository (this site) is the main code and documentation source, whereas the project bitacore is managed via the blog [steam-project.blogspot.com](https://steam-project.blogspot.com)
