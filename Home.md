@@ -4,12 +4,12 @@ This is the home page of the STEAM project Wiki. This page contains a general in
 * [Getting started](wiki/Getting-Started): An exposition of all the STEAM entities and relationships
 * [Requirements](wiki/Requirements): Project high level requirements
 * Interfaces:
-** [Litems interface]: Litem interface definition
-** [Concentrators interface]: Concentrator interface definition
-** [Manager interface]: Manager interface definition
+* * [Litems interface]: Litem interface definition
+* * [Concentrators interface]: Concentrator interface definition
+* * [Manager interface]: Manager interface definition
 * Protocol:
-** [Litems protocol]: Litem protocol definition
-** [Concentrators protocol]: Concentrator protocol definition
-** [Manager protocol]: Manager protocol definition
+* * [Litems protocol]: Litem protocol definition
+* * [Concentrators protocol]: Concentrator protocol definition
+* * [Manager protocol]: Manager protocol definition
 * [FAQs](wiki/FAQs): Frequently Asked Questions
 * [Glossary](wiki/Glossary): Project term definitions
