@@ -3,7 +3,7 @@ This is the home page of the STEAM project Wiki. This page contains a general in
 * [Project overview](wiki/Project-Overview): A quick vision of the project and resources, suggested documentation entry point
 * [Getting started](wiki/Getting-Started): An exposition of all the STEAM entities and relationships
 * Requirements: Project high level requirements
-  * [Litem requirements]: Litem functional requirements
+  * [Litem requirements](wiki/Litem-requirements): Litem functional requirements
   * [Concentrator requirements]: Concentrator functional requirements
   * [Manager requirements]: Manager functional requirements
 * Interfaces:
