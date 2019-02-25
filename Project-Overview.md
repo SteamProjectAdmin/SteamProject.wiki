@@ -6,7 +6,7 @@ However, and just to define a clear project scope, the aim is just defining inte
 The project works are based on a project documentation defined on this Wiki. This documentation, and its suggested reading order, is defined as follows:
 
 1. [Getting Started](https://github.com/SteamProjectAdmin/SteamProject/wiki/Getting-Started) document where the background of the project is exposed
-2. [Requirements](https://github.com/SteamProjectAdmin/SteamProject/wiki/Requirements) document, where the project functional requirements are defined
+2. Requirements documents ([Litems](wiki/Litem-requirements), [Concentrators], Managers), where the project functional requirements are defined
 3. "Interfaces" documents, where the different project entity interfaces are designed
 4. "Protocols" documents, where the implementation of the interfaces as data exchange protocols are specified
 
